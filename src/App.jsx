@@ -1,8 +1,10 @@
 import React from 'react';
-import { BrowserRouter } from 'react-router';
+import { BrowserRouter, Routes, Route } from 'react-router';
 import Navbar from './components/Navbar/Navbar';
 import MusicPlayer from './components/MusicPlayer/MusicPlayer';
 import { Play, Pause } from 'lucide-react';
+import AllSongs from './pages/AllSongs/AllSongs';
+import Playlists from './pages/Playlists/Playlists';
 
 const App = () => {
 	return (
@@ -12,7 +14,15 @@ const App = () => {
 
 				<Navbar />
 
-				<div className='flex-1 max-w-6xl mx-auto w-full p-4 space-y-2'></div>
+				<div className='flex-1 max-w-6xl mx-auto w-full p-4 space-y-2'>
+					{' '}
+					<Routes>
+						<Route path='/' element={<AllSongs />} />
+						<Route path='/playlists' element={<Playlists />} />
+					</Routes>
+				</div>
+
+				<MusicPlayer />
 			</div>
 		</BrowserRouter>
 	);
