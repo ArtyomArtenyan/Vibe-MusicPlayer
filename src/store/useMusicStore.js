@@ -12,8 +12,8 @@ const songs = [
 		id: 2,
 		title: 'Rae Sremmurd - Swang',
 		artist: 'transient',
-		url: '/songs/Breaching.wav',
-		duration: '3:45',
+		url: '/songs/Rae Sremmurd - Swang - Transient.mp3',
+		duration: '10:24',
 	},
 	{
 		id: 3,
