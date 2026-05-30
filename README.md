@@ -1,16 +1,52 @@
-# React + Vite
+# VibeMusicPlayer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek and modern music player built with React, Vite, and Zustand.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dynamic Audio Playback:** Seamlessly play, pause, and skip tracks.
+- **Real-time Progress:** Track your listening progress with a dynamic progress bar.
+- **Volume Control:** Adjust the volume to your liking.
+- **Modern UI:** Responsive and aesthetically pleasing design using Tailwind CSS and Lucide React icons.
+- **State Management:** Efficient state handling with Zustand.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, Tailwind CSS
+- **Icons:** Lucide React
+- **State Management:** Zustand
+- **Routing:** React Router
+- **Build Tool:** Vite
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## Folder Structure
+
+- `src/components/`: Reusable UI components like `MusicPlayer` and `Navbar`.
+- `src/pages/`: Page components for different routes.
+- `src/store/`: Zustand store for global state management.
+- `public/songs/`: Audio files.
+
+## License
+
+MIT
